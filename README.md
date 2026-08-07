@@ -1,4 +1,4 @@
-# Hi, I'm [Jose Norlan Baisa]! 👋
+# Hi, I'm Jose Norlan Baisa! 👋
 
 Welcome to my GitHub profile! I'm currently exploring different paths in tech and building practical applications with PHP and modern frontend tools.
 
@@ -54,11 +54,6 @@ I'm learning and figuring out which direction fits me best:
 - Payment integration with PayMongo
 - User feedback with SweetAlert2
 - Guided tours with Driver.js/Intro.js
-
-## 📊 GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=josebaisa-dev&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=josebaisa-dev&layout=compact)
 
 ## 🤝 Let's Connect & Learn Together
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/josebaisa-dev)
